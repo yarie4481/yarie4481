@@ -142,7 +142,10 @@ These are company and client systems, so the source code is private. I am happy 
 
 <div align="center">
 
-<a href="https://github.com/yarie4481"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fyarie4481%3Fy%3D2026&query=%24.total.2026&label=Contributions%20in%202026&style=for-the-badge&color=2c5364&logo=github&logoColor=white" alt="GitHub contributions in 2026" /></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg" />
+  <img src="assets/streak-light.svg" alt="GitHub contributions this year, current streak, and longest streak for yarie4481" />
+</picture>
 
 </div>
 
