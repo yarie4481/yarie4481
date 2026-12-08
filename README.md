@@ -142,14 +142,9 @@ These are company and client systems, so the source code is private. I am happy 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=yarie4481&theme=dark&hide_border=true" />
-  <img src="https://streak-stats.demolab.com?user=yarie4481&theme=default&hide_border=true" alt="GitHub contribution totals and streak for yarie4481" />
-</picture>
+<a href="https://github.com/yarie4481"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub-contributions-api.jogruber.de%2Fv4%2Fyarie4481%3Fy%3D2026&query=%24.total.2026&label=Contributions%20in%202026&style=for-the-badge&color=2c5364&logo=github&logoColor=white" alt="GitHub contributions in 2026" /></a>
 
 </div>
-
-More than 3,400 contributions since December 2023: 210 in 2024, 1,402 in 2025, and 1,792 in 2026 (as of 7 December 2026). About 98% of my contributions in the last 12 months went to private company and client repositories, so the public repositories above are a small part of the work.
 
 ## Experience
 
