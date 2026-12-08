@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Yared%20Wubie&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Senior%20Golang%20Backend%20Developer&descSize=19&descAlignY=58" alt="Yared Wubie, Senior Golang Backend Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Yared%20Wubie&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Senior%20Backend%20%26amp%3B%20Full%20Stack%20Developer&descSize=19&descAlignY=58" alt="Yared Wubie, Senior Backend and Full Stack Developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=00ADD8&center=true&vCenter=true&width=640&height=40&lines=Go+microservices+at+10k%2B+requests+per+minute;Payments%3A+Stripe%2C+ePay%2C+Telebirr%2C+CBE%2C+StarPay;Offline-first+Flutter+apps;Docker%2C+Kubernetes%2C+Prometheus%2C+Grafana" alt="Go microservices, payment integrations with Stripe, ePay, Telebirr, CBE and StarPay, offline-first Flutter apps, and the infrastructure they run on" />
 
-**Senior Golang Backend Developer** · Microservices · Flutter · Full Stack · DevOps
+**Senior Backend & Full Stack Developer** · Go · Microservices · Flutter · DevOps
 
-Addis Ababa, Ethiopia (UTC+3) · Open to international remote roles
+Addis Ababa, Ethiopia (UTC+3) · Open to remote and hybrid roles
 
 <a href="https://www.linkedin.com/in/yared-wubie-3ababa297/"><img src="https://img.shields.io/badge/LinkedIn-Yared%20Wubie-0A66C2?style=for-the-badge" alt="LinkedIn: Yared Wubie" /></a>
 <a href="mailto:yaredwu02@gmail.com"><img src="https://img.shields.io/badge/Email-yaredwu02%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email: yaredwu02@gmail.com" /></a>
@@ -168,7 +168,7 @@ These are company and client systems, so the source code is private. I am happy 
 
 ## Contact
 
-I am open to senior backend and full stack roles with international teams, working remotely from UTC+3.
+I am open to senior backend and full stack roles, remote or hybrid.
 
 - Email: [yaredwu02@gmail.com](mailto:yaredwu02@gmail.com)
 - LinkedIn: [linkedin.com/in/yared-wubie-3ababa297](https://www.linkedin.com/in/yared-wubie-3ababa297/)
